@@ -1,0 +1,42 @@
+
+.text
+{
+     margin: 200px;
+    background-color: rgb(100, 3, 3);
+    width: 200px;
+    height: 136px;
+    font-style: italic;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 34px 0px;
+    position: relative;
+}
+.heart
+{
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    animation-name:heart ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes heart
+{
+  0% {
+    bottom: 90%;
+}
+50% {
+    bottom: 150%;
+}
+100% {
+    bottom: 90%;
+
+}
+}
+
+
